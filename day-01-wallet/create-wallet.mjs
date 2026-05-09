@@ -1,16 +1,3 @@
-// import solanaWeb3 from "@solana/web3.js";
-
-// const { Keypair } = solanaWeb3;
-
-// // Generate new wallet
-// const wallet = Keypair.generate();
-
-// console.log("Wallet Address:");
-// console.log(wallet.publicKey.toString());
-
-// console.log("\nSecret Key:");
-// console.log(wallet.secretKey);
-
 import solanaWeb3 from "@solana/web3.js";
 
 const { Keypair, Connection, clusterApiUrl } = solanaWeb3;
